@@ -19,7 +19,8 @@ export default defineConfig({
       { icon: 'github', link: 'https://github.com/TrustATree/xenwriting.com' }
     ],
     nav: [
-      { text: 'Home/Introduction', link: '/' },
+  { text: 'Home/Introduction', link: '/' },
+  { text: 'Games', link: '/games/' },
       {
         text: 'Stories by TreeXen',
         items: [
