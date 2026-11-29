@@ -9,7 +9,7 @@ description: A neon arcade survival game.
 Survive as long as possible!
 
 <script setup>
-import NeonSurvivor from '../components/NeonSurvivor.vue'
+import NeonSurvivor from '../components/Neon_Survivor.vue'
 </script>
 
 <NeonSurvivor />
