@@ -4,4 +4,4 @@
 
 ## Available Games
 
-- [Neon Survivor](/games/Neon_Survivor.md)
+- [Neon Survivor](./Neon_Survivor)
