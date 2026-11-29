@@ -1,9 +1,15 @@
+
+---
+title: Neon Survivor
+description: A neon arcade survival game.
+---
+
 # Neon Survivor
 
-## Survive for as long as possible!
+Survive as long as possible!
 
 <script setup>
-import Neon_Survivor.vue from '../components/Neon_Survivor.vue'
+import NeonSurvivor from '../../components/NeonSurvivor.vue'
 </script>
 
-<Neon_Survivor />
+<NeonSurvivor />
