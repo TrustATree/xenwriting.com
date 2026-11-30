@@ -4,10 +4,8 @@ import container from 'markdown-it-container'
 import { getStoryUpdates } from './story-updates.mjs'
 
 export default defineConfig({
-  srcDir: 'docs',
-
   title: "TreeXen's Stories",
-description: "Stories written by TreeXen",
+  description: "Stories written by TreeXen",
   head: [['link', { rel: 'icon', href: '/favicon.ico' }]],
   sitemap: {
     hostname: 'https://xenwriting.com'
