@@ -152,16 +152,24 @@ function handleKey(e, down) {
   keys[key] = down
 }
 
+function onKeyDown(e) {
+  handleKey(e, true)
+}
+
+function onKeyUp(e) {
+  handleKey(e, false)
+}
+
 onMounted(() => {
   ctx = canvas.value.getContext('2d')
-  window.addEventListener('keydown', e => handleKey(e, true))
-  window.addEventListener('keyup', e => handleKey(e, false))
+  window.addEventListener('keydown', onKeyDown)
+  window.addEventListener('keyup', onKeyUp)
 })
 
 onUnmounted(() => {
   cancelAnimationFrame(animation)
-  window.removeEventListener('keydown', e => handleKey(e, true))
-  window.removeEventListener('keyup', e => handleKey(e, false))
+  window.removeEventListener('keydown', onKeyDown)
+  window.removeEventListener('keyup', onKeyUp)
 })
 </script>
 
