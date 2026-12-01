@@ -1,6 +1,7 @@
 <script setup>
 import NeonSurvivor from '../components/Neon_Survivor.vue'
 import LittleGuySandbox from '../components/Little_Guy_Sandbox.vue'
+import Gravity_Goblin from '../components/Gravity_Goblin.vue'
 </script>
 
 # Games arcade
@@ -20,3 +21,8 @@ import LittleGuySandbox from '../components/Little_Guy_Sandbox.vue'
 <ClientOnly>
   <LittleGuySandbox />
 </ClientOnly>
+
+### Gravity Goblin
+<ClientOnly>
+  <Gravity_Goblin />
+  </ClientOnly>
