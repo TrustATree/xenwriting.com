@@ -6,7 +6,7 @@ import Gravity_Goblin from '../components/Gravity_Goblin.vue'
 
 # Games arcade
 
-## 1.0 Pre-Release 1
+## 1.0 Pre-Release 3
 
 ## Available Games
 
@@ -26,3 +26,25 @@ import Gravity_Goblin from '../components/Gravity_Goblin.vue'
 <ClientOnly>
   <Gravity_Goblin />
   </ClientOnly>
+
+## Update Log
+
+1.0 Pre-Release 1
+
+Added page, added Neon Survivor
+
+* * *
+
+1.0 Pre-Release 2
+
+Added Little Guy Sandbox
+
+Little Guy Sandbox UI is kinda broken
+
+* * *
+
+1.0 Pre-Release 3
+
+Added Gravity Goblin
+
+Added update log
