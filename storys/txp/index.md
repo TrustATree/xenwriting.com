@@ -668,7 +668,7 @@ All the screaming, yelling, gunshots...
 
 She might relive it in 3 days.
 
-The date is september 15th, 2025. 10 years ago on september 18th, Xen's father was arrested and sent to prison, convicted of attempted murder on his wife. Just minutes before his arrest, he attempted the same on Xen, escaping the officer's grasp and aiming his shotgun directly at her forehead. Xen was a split second from death.
+The date is September 15th, 2025. 10 years ago on september 18th, Xen's father was arrested and sent to prison, convicted of attempted murder on his wife. Just minutes before his arrest, he attempted the same on Xen, escaping the officer's grasp and aiming his shotgun directly at her forehead. Xen was a split second from death.
 
 Her father was sentenced to life in prison, but slowly lowered that sentence to 10 years due to good behaviour.
 
@@ -767,3 +767,59 @@ He locked the door.
 No words were passed that night, yet the silence was loud.
 
 That was the first night Xen cried herself to sleep.
+
+## Episode 12
+
+Silence filled her house. The only noise she heard was the clock tick, or the cars outside.
+
+Then, the loud bang on the door. She jumped out of her skin.
+
+'XEN! OPEN UP!' A loud male voice boomed through the door.
+
+The handle rattled for a good second.
+
+She heard tackling outside the door. People yelling, wrestling, and eventually a taser.
+
+Sirens wailed as they drove off.
+
+The silence returned.
+
+* * *
+
+About an hour later, a lighter knock on the door breaks the silence.
+
+She opens the door to find her boyfriend standing at the door, looking sheepish.
+
+'I heard about what happened earlier... I'm so sorry you had to experience that..' He glances around nervously, avoiding eye contact.
+
+'It's... it's fine, just come in..'
+
+He comes in, giving her a warm, tight hug. She blushes, and buries her head into his neck, tears threatening to fall.
+
+'You're too good to me...'
+
+'It's nothing, you deserve it,' he shuts the door, picking her up bridal style and taking her to the couch, 'Let's just watch a movie for now, beautiful.'
+
+* * *
+
+The minute he left, she broke down in tears. She dragged herself to bed and had to cry herself to sleep. The bandages on her foot felt heavier than they should, and her pillow slowly got damper as she cried.
+
+It was the second night she ever cried herself to sleep.
+
+Her trauma finally caught up to her. She had never felt this emotionally unstable in her entire lifetime.
+
+* * *
+
+Xen looked up at her dad the next night, with big, curious eyes. She felt vulnerable.
+
+'Dad..?'
+
+'Yeah'
+
+'I love you.'
+
+He smiled warmly, 'I love you too, Xen.'
+
+He kissed her forehead and turned the lamp off, plunging her room into darkness.
+
+Almost exactly 9 years later, she lied in the same bed, with a completely different expression. This time there was no father to kiss her goodnight. No one to love, no one to comfort her. The light stayed off deep into the next morning.
