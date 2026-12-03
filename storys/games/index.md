@@ -2,7 +2,7 @@
 import NeonSurvivor from '../components/Neon_Survivor.vue'
 import LittleGuySandbox from '../components/Little_Guy_Sandbox.vue'
 import Gravity_Goblin from '../components/Gravity_Goblin.vue'
-import tetris from 'storys/public/tetris.html'
+import tetris from '../components/tetris.html'
 </script>
 
 # Games arcade
@@ -30,7 +30,7 @@ import tetris from 'storys/public/tetris.html'
 
 ### Tetris
 <ClientOnly>
-  <Tetris />
+  <tetris />
   </ClientOnly>
 
 ## Update Log
