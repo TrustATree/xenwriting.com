@@ -2,6 +2,7 @@
 import NeonSurvivor from '../components/Neon_Survivor.vue'
 import LittleGuySandbox from '../components/Little_Guy_Sandbox.vue'
 import Gravity_Goblin from '../components/Gravity_Goblin.vue'
+import tetris from 'storys/public/tetris.html'
 </script>
 
 # Games arcade
@@ -27,6 +28,11 @@ import Gravity_Goblin from '../components/Gravity_Goblin.vue'
   <Gravity_Goblin />
   </ClientOnly>
 
+### Tetris
+<ClientOnly>
+  <Tetris />
+  </ClientOnly>
+
 ## Update Log
 
 1.0 Pre-Release 1
@@ -48,3 +54,7 @@ Little Guy Sandbox UI is kinda broken
 Added Gravity Goblin
 
 Added update log
+
+1.0
+
+Added Tetris and prayed it worked
