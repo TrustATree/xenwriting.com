@@ -2,7 +2,6 @@
 import NeonSurvivor from '../components/Neon_Survivor.vue'
 import LittleGuySandbox from '../components/Little_Guy_Sandbox.vue'
 import Gravity_Goblin from '../components/Gravity_Goblin.vue'
-import tetris from '../components/tetris.html'
 </script>
 
 # Games arcade
@@ -29,9 +28,7 @@ import tetris from '../components/tetris.html'
   </ClientOnly>
 
 ### Tetris
-<ClientOnly>
-  <tetris />
-  </ClientOnly>
+<iframe src="/games/tetris.html" title="Xen Tetris" width="560" height="680" style="border: 0; max-width: 100%;" ></iframe>
 
 ## Update Log
 
@@ -58,3 +55,5 @@ Added update log
 1.0
 
 Added Tetris and prayed it worked
+
+Fix 1: imported tetris with an iframe instead and still prayed it worked
