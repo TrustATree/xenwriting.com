@@ -25,7 +25,6 @@ const funFacts = [
   "I'm trapped in the fish dimension",
   "Xen has never beaten Minecraft",
   "Hat_nal took 9 minutes to name 26 vocaloids he knows",
-  "Hat_nal coded the snake button and nothing else",
   "Hat_nal randomly met Xen's childhood friend at school and they're still friends to this day!",
   "Hat_nal + Xen = Yonkagor",
   "Xen spent 3 hours straight trying to load into 'Skate.' and the game didn't even load",
